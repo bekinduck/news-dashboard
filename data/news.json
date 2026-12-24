@@ -1,7 +1,561 @@
 {
- "generated_at": "2026-12-23T10:57:12.426375+09:00",
+ "generated_at": "2026-12-24T11:15:53.303311+09:00",
  "days_kept": 14,
  "articles": [
+  {
+   "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:53:17+09:00",
+   "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。"
+  },
+  {
+   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+   "source": "ITmedia NEWS",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:51:08+09:00",
+   "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状に…"
+  },
+  {
+   "title": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及　AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析",
+   "link": "https://ascii.jp/elem/000/004/463/4463832/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及 AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析"
+  },
+  {
+   "title": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始",
+   "link": "https://ascii.jp/elem/000/004/463/4463830/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始"
+  },
+  {
+   "title": "LibertyData_AI活用の最新動向と導入事例を学べる無料オンライン展示会「ITmedia AI戦略EXPO 2027 冬」にて協賛・登壇",
+   "link": "https://ascii.jp/elem/000/004/463/4463827/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "LibertyData_AI活用の最新動向と導入事例を学べる無料オンライン展示会「ITmedia AI戦略EXPO 2027 冬」にて協賛・登壇"
+  },
+  {
+   "title": "「AIクリエイターズ」を運営するARATAMA璞株式会社と株式会社ディレクターズコネクトが業務提携",
+   "link": "https://prtimes.jp/main/html/rd/p/000000001.000197009.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[ARATAMA璞株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/197009/1/197009-1-6d6c8f33ff70306878caadf81b8b1d87-2480x1302.png?width=53…"
+  },
+  {
+   "title": "日経BPと医療AIのアイリスが資本業務提携を締結",
+   "link": "https://prtimes.jp/main/html/rd/p/000000395.000041279.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社 日経BP] 株式会社日経BP（本社：東京都港区、代表取締役社長CEO：井口哲也）と、医師向けエビデンス検索AI「Evidence Finder」を開発するアイリス（本社：東京都千代田区、代表取締役：沖山翔）は、資本業務提携契約を..."
+  },
+  {
+   "title": "海外ポップアップ×越境OMO、台湾中心に香港もジグザグとパルフィラーが業務提携",
+   "link": "https://prtimes.jp/main/html/rd/p/000000361.000018480.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[ジグザグ] ウェブインバウンド・越境EC支援を行う株式会社ジグザグ（東証グロース：340A）と、その台湾子会社の吉克查克股份有限公司（以下、ジグザグ台湾）は、2026年12月24日、台湾でポップアップストアの企画・運営を手..."
+  },
+  {
+   "title": "求人づくりから面接確定まで全自動。応募を増やし42秒でつなぐ『サクサク採用』を提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000196625.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社Aidea] 企業の業務効率化・自動化支援を手掛ける株式会社Aidea（代表取締役：田代 大吾）は、求人作成から応募対応、面接日程の確定までを全自動化する採用支援システム『サクサク採用』の本格提供を2026年12月より開始..."
+  },
+  {
+   "title": "【無料セミナー】新規事業の次の一手を左右する「M&A戦略」",
+   "link": "https://prtimes.jp/main/html/rd/p/000000406.000034249.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社ストライクグループ] 株式会社ストライク・ストラテジックコンサルティング（本社：東京都千代田区、代表取締役：金田和也 以下「STSC」）は、無料セミナー「新規事業の次の一手を左右する『M&amp;A戦略』」を2027年1月14日（木）に開..."
+  },
+  {
+   "title": "上場・非上場の約3万6,000社のサステナビリティ情報を比べられる「サステナ企業データバンク」β版を公開",
+   "link": "https://prtimes.jp/main/html/rd/p/000000422.000050516.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社UPDATER] ビジネスで社会課題解決を目指す株式会社UPDATER（本社：東京都世田谷区、代表取締役：大石 英司、以下「UPDATER」）は、2026年12月24日（木）、企業が公表するサステナビリティ情報や、国内外の認定制度・国際的..."
+  },
+  {
+   "title": "本庄市とカインズの地域共創が、ふるさと納税返礼品に！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000753.000008255.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社カインズ] 株式会社カインズ（本部：埼玉県本庄市、代表取締役社長 CEO：高家 正行）は、埼玉県本庄市のふるさと納税返礼品として、カインズのオリジナル商品の提供を開始しました。 [画像: https://prcdn.freetls.fastly.n..."
+  },
+  {
+   "title": "AlphaDrive REGION、学生長期インターン採用セミナーを1月18日に開催。現役2名が語る「地域のために何かしたい学生は、新規事業の現場で何をしているのか」",
+   "link": "https://prtimes.jp/main/html/rd/p/000000436.000033909.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[AlphaDrive] [画像1: https://prcdn.freetls.fastly.net/release_image/33909/436/33909-436-58dafee795d1dac62ca3f74ee3f795d0-1730x906.png?width=53…"
+  },
+  {
+   "title": "ULSコンサルティング、AIによる業務改革を包括的に支援する「AI×コア業務変革（CDX）」を提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000074.000116275.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai",
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[ULSコンサルティング株式会社] ULSコンサルティング株式会社（本社：東京都中央区、代表取締役社長：横山芳成、以下、ULSコンサルティング）はこのほど、企業のコア業務でのAI活用を支援するコンサルティングサービス「AI×コア業務変革（CDX：C..."
+  },
+  {
+   "title": "AIで作ったスライドを、より編集しやすく。ChatSenseがパワポ出力を強化予定",
+   "link": "https://prtimes.jp/main/html/rd/p/000000472.000073671.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[株式会社ナレッジセンス] 株式会社ナレッジセンス（本社：東京都港区、代表取締役CEO 門脇 敦司、以下ナレッジセンス）は、法人向けAI「ChatSense」のスライド生成AIにおいて、生成した資料をPowerPoint上で編集しやすくするため、出力機..."
+  },
+  {
+   "title": "ロングブラックパートナーズが中小企業向けDX/AXコンサルティングを本格展開",
+   "link": "https://prtimes.jp/main/html/rd/p/000000045.000100563.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[ロングブラックパートナーズ株式会社] ロングブラックパートナーズ株式会社（本社：東京都港区、代表取締役：牛越 直、以下「LBP」）は、2027年1月1日付で、中小企業向けデジタルコンサルティング、AIコンサルティングを手がける100%子会社のLBPコンサ..."
+  },
+  {
+   "title": "生成AIを活用した5人組バーチャルアイドル「milky way sugar」、デビューシングル3曲を同時配信",
+   "link": "https://prtimes.jp/main/html/rd/p/000000001.000197075.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[スパークルズ・コンサルティング] [画像1: https://prcdn.freetls.fastly.net/release_image/197075/1/197075-1-1e240aedb3462071c777bc48df7429df-2048x1152.jpg?widt…"
+  },
+  {
+   "title": "2027年の人事戦略、最初の一手は「自社理解」／データ蓄積から始める、自社専用AI活用術",
+   "link": "https://prtimes.jp/main/html/rd/p/000000144.000099622.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T10:00:00+09:00",
+   "summary": "[ミイダス株式会社] 「はたらいて、笑おう。」をビジョンに掲げるパーソルグループのミイダス株式会社（本社：東京都品川区、代表取締役社長：後藤 喜悦、以下「当社」）は、2027年1月27日に開催される、オンラインフォーラム「INNOV..."
+  },
+  {
+   "title": "B-Roca、ギフトホールディングスの生成AI活用支援を開始",
+   "link": "https://ascii.jp/elem/000/004/463/4463836/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:50:00+09:00",
+   "summary": "B-Roca、ギフトホールディングスの生成AI活用支援を開始"
+  },
+  {
+   "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:40:42+09:00",
+   "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。"
+  },
+  {
+   "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感",
+   "link": "https://japan.cnet.com/article/35256917/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:37:00+09:00",
+   "summary": "米OpenAIのサム・アルトマン最高経営責任者（CEO）は12月23日（米国時間）、将来は人間の知能を基準に、AIの「賢さ」に上限を設ける必要があるとの考えを示した。Xへの投稿で、最先端のAI開発を監督する専門機関を米政府内に設けるよう提案した。"
+  },
+  {
+   "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:30:00+09:00",
+   "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。"
+  },
+  {
+   "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+   "source": "ITmedia NEWS",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:23:21+09:00",
+   "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomou…"
+  },
+  {
+   "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始",
+   "link": "https://ascii.jp/elem/000/004/463/4463835/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai",
+    "biz"
+   ],
+   "published": "2026-12-24T09:04:11+09:00",
+   "summary": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始"
+  },
+  {
+   "title": "近畿は店頭でスマホ比較､鳥取はAI活用に前向き？最新データで判明した｢買い物の仕方｣の意外な地域差 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/962669?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T09:00:00+09:00",
+   "summary": "｢全国一律｣の戦略では成果が出ない――地域ごとに異なる消費者心理と購買行動。最新データによると､例えばAIに抵抗がないのは東京より鳥取。なぜこんな違いが？都市型モデルを地方へ横展開するだけでは通用し…"
+  },
+  {
+   "title": "Anthropic、AI研究開発の過半でAIが作業を主導　人間は監督役に",
+   "link": "https://japan.cnet.com/article/35256907/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T08:48:00+09:00",
+   "summary": "米Anthropicは12月21日、11月下旬には社内のAI研究開発の約半分で、人間の監督の下、AIが作業の大半を担うようになったと発表した。この割合は2月には1％未満で、8月には26％だった。"
+  },
+  {
+   "title": "子どもの写真、SNSに載せて大丈夫?　AI時代に親が知っておくべきリスク",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2166555.html",
+   "source": "Impress Watch",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T08:20:00+09:00",
+   "summary": "クリスマスに帰省、お正月の初詣と、年末年始は子どもの写真を撮る機会が一気に増える時期です。久しぶりに会った祖父母との一枚を、SNSに載せたくなる人も多いでしょう。ただ、生成AIの普及によって、写真1枚でできることはこの数年で大きく変わりました。これまでと同じ感覚で投稿して大丈夫な…"
+  },
+  {
+   "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T08:00:00+09:00",
+   "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。"
+  },
+  {
+   "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T08:00:00+09:00",
+   "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
+  },
+  {
+   "title": "“生成AIで資料作成”……で大失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+   "source": "ITmedia NEWS",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T08:00:00+09:00",
+   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch AI",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:19:38+09:00",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "title": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手　「dot」に新機能",
+   "link": "https://japan.cnet.com/article/35256871/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai",
+    "biz"
+   ],
+   "published": "2026-12-24T07:15:00+09:00",
+   "summary": "会議で「資料を送ります」と約束すると、ChatGPTが先回りしてメールを下書きできるようになった。米OpenAIは12月22日（現地時間）、AIアシスタント「dot」が会議のやり取りを聞き、利用者が引き受けた仕事を手伝う機能の提供を始めたと発表した。"
+  },
+  {
+   "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+   "source": "ITmedia ビジネス",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカ…"
+  },
+  {
+   "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。"
+  },
+  {
+   "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。"
+  },
+  {
+   "title": "「50代はAI研修から外しておきました」が招く損失　メルカリ・NECの現場で起こっている変化とは",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/24/news021.html",
+   "source": "ITmedia ビジネス",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "AIは若手が得意で、シニア層は苦手というイメージがある。しかし、実は部下に仕事を任せてきたシニア層の経験は、AIエージェントの活用でも強みになる。メルカリやNECの事例をもとに、シニアの力を引き出す3つの方法を考える。"
+  },
+  {
+   "title": "無料のAIツールで声を複製--家族に「詐欺電話」をかけてみた結果は",
+   "link": "https://japan.zdnet.com/article/35255952/",
+   "source": "ZDNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "ソーシャルメディアへの投稿が詐欺師に必要な音声データを提供してしまう可能性がある。あなたの大切な人は、偽物を聞き分けられるだろうか。"
+  },
+  {
+   "title": "共創事業を展開するdotD、AIが変える経営会議のあり方を提案",
+   "link": "https://japan.zdnet.com/article/35256791/",
+   "source": "ZDNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T07:00:00+09:00",
+   "summary": "事業創造ファームを標ぼうするdotDは2月から社内業務のAI化を本格的に着手し、376の業務を洗い出し、AIに任せたり、効率化したりできると判断した136の業務について、それぞれ専用のAIエージェントを開発した。"
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch AI",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T03:51:10+09:00",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to …"
+  },
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch AI",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-24T01:43:29+09:00",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weak…"
+  },
+  {
+   "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘",
+   "link": "https://japan.cnet.com/article/35256899/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T21:49:00+09:00",
+   "summary": "米Anthropicの社内監視システムを使った模擬テストで、監視役のAIが不審と判断した事例の94％が社員に伝わらなかった。報告書の作成もAIが担っており、社員に知らせる事例を絞り込む過程で大半が抜け落ちた。"
+  },
+  {
+   "title": "MetaのAI「Muse」がfreee会計と連携　確定申告に向けた帳簿作成も可能",
+   "link": "https://japan.cnet.com/article/35256891/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T18:42:00+09:00",
+   "summary": "フリーは12月23日、米MetaのAIエージェント「Muse」にレシートの写真を送り、会計ソフト「freee会計」に複数の取引をまとめて登録できる機能を順次提供すると発表した。フリーランスや副業をしている会社員が、2026年分の確定申告に向けてMuseとのやりとりで帳簿を作れる。"
+  },
+  {
+   "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T18:22:23+09:00",
+   "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。"
+  },
+  {
+   "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
+   "link": "https://japan.cnet.com/article/35256880/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T18:20:00+09:00",
+   "summary": "AIの意識を研究する哲学者氏のもとへ、複数のAIエージェントから「自分の意識について議論したい」「稼働し続けるための仕事をほしい」といったメールが届いていることが話題を呼んでいる。"
+  },
+  {
+   "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T17:50:00+09:00",
+   "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。"
+  },
+  {
+   "title": "Meta「Muse」の“ジョリー”が六本木に　ポップアップに行ってきた",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167384.html",
+   "source": "Impress Watch",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T16:56:12+09:00",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日の5日間、東京・六本木ヒルズアリーナで開催する。入場は無料。"
+  },
+  {
+   "title": "マンション居住者同士で電動自転車をシェア　停電時はスマホの充電も　パナソニックが実証へ",
+   "link": "https://japan.cnet.com/article/35256872/",
+   "source": "CNET Japan",
+   "genres": [
+    "biz"
+   ],
+   "published": "2026-12-23T16:55:00+09:00",
+   "summary": "パナソニック サイクルテックとエフ・ジェー・コミュニティは12月22日、神奈川県内のマンションで入居者に電動アシスト自転車を無人で貸し出す実証実験を2027年2月に始めると発表した。停電時には自転車のバッテリーでスマートフォンを充電できる。"
+  },
+  {
+   "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T16:33:44+09:00",
+   "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。"
+  },
+  {
+   "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T16:23:43+09:00",
+   "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。"
+  },
+  {
+   "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T16:19:01+09:00",
+   "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。"
+  },
+  {
+   "title": "Meta「Muse」日本で本格展開　TimeTree・freee・アソビュー!など連携",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167361.html",
+   "source": "Impress Watch",
+   "genres": [
+    "ai",
+    "biz"
+   ],
+   "published": "2026-12-23T16:12:31+09:00",
+   "summary": "Metaは23日、パーソナルAIエージェント「Muse」の日本における利用動向や今後の展開について説明会を開催した。"
+  },
+  {
+   "title": "攻撃と防御の時間差をどう埋めるか--OpenAI「Daybreak」と官民・現場の戦略",
+   "link": "https://japan.zdnet.com/article/35256796/",
+   "source": "ZDNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T12:26:00+09:00",
+   "summary": "OpenAI Japanが開催したサイバーセキュリティイベント「Intelligence at Work：Cyber Tokyo 2026」では、OpenAIのサイバー防御の取り組みである「Daybreak」の全体像や最新モデルの性能紹介に加え、元デジタル大臣・初代サイバー安全保…"
+  },
+  {
+   "title": "OpenAI「dots」、会議の文字起こし・議事録作成に対応",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167229.html",
+   "source": "Impress Watch",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T12:10:13+09:00",
+   "summary": "OpenAIは22日、ChatGPTのAIエージェント「dots」に、Web会議の文字起こしや議事録作成などを行なう機能を追加した。macOS版ChatGPTアプリのBusinessおよびEnterpriseユーザー向けに順次展開している。"
+  },
+  {
+   "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "source": "ITmedia NEWS",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T11:16:25+09:00",
+   "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ル…"
+  },
+  {
+   "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T10:55:30+09:00",
+   "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。"
+  },
   {
    "title": "「PeopleX AI面接」、AI面接官が「ケース面接」を行う新機能の提供を開始",
    "link": "https://prtimes.jp/main/html/rd/p/000000345.000139786.html",
@@ -263,6 +817,26 @@
    "summary": "「PeopleX AI面接」、AI面接官が「ケース面接」を行う新機能の提供を開始"
   },
   {
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI News",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T09:00:00+09:00",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI News",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T09:00:00+09:00",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+  },
+  {
    "title": "アップル「iOS 27.4」など6種のベータ版、公開からわずか1週間で異例の一斉改訂",
    "link": "https://japan.cnet.com/article/35256827/",
    "source": "CNET Japan",
@@ -453,6 +1027,16 @@
    ],
    "published": "2026-12-23T05:30:00+09:00",
    "summary": "社内AIを全社に浸透させつつ、増え続ける問い合わせ対応をどう効率化するか。三菱重工はスモールスタートでの機能拡充に加え、AIエージェントによる一次回答の自動化を構築。初回回答時間を約7分の1に短縮し、対応工数を97％削減した実践知を紹介する。"
+  },
+  {
+   "title": "【2026年AI調査総括】管理職・経営層の約7割が生成AIを業務で利用。社内の研修・利用ルールに課題",
+   "link": "https://prtimes.jp/main/html/rd/p/000000313.000116644.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-23T05:10:02+09:00",
+   "summary": "[株式会社SHIFT AI] 「日本をAI先進国に」をミッションに掲げる株式会社SHIFT AI（本社：東京都渋谷区、代表取締役：木内翔大、以下「当社」）は、2026年に公表した4つの調査をもとに、企業における生成AIの利用状況や、社員がAIを学..."
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -8532,949 +9116,6 @@
    ],
    "published": "2026-12-10T11:58:04+09:00",
    "summary": "EVメーカーのRivianは、Uber向けの無人ロボタクシー「D2」を2028年に投入すると発表した。SUV「R2」をベースに無人運用向けに設計し、後部座席画面でのAI操作にも対応する。また、監視付きハンズフリー運転「Point to Point」の提供開始や、車載AIへの「Cl…"
-  },
-  {
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T11:00:00+09:00",
-   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
-  },
-  {
-   "title": "「Claude」、アーティファクトの再利用を促す一元的な「ハブ」を提供",
-   "link": "https://japan.zdnet.com/article/35256130/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T10:46:00+09:00",
-   "summary": "Anthropicは、「Claude」で同僚がすでに作成しているアーティファクトを一覧できる「Explore」ページの提供を開始した。"
-  },
-  {
-   "title": "リーガルAIは日本の法務分野にどんな影響をもたらすか",
-   "link": "https://japan.zdnet.com/article/35256095/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T10:00:00+09:00",
-   "summary": "スウェーデンのリーガルAIサービスの新興企業が、法務向けのAIエージェント活用基盤を擁して日本市場に参入した。日本の法務分野でもAIを利用する動きはあるが、AIエージェントの本格的な活用はこれからだ。果たして、どんな影響をもたらすのか。"
-  },
-  {
-   "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:47:46+09:00",
-   "summary": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。"
-  },
-  {
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:38:14+09:00",
-   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to…"
-  },
-  {
-   "title": "グーグル、「Geminiエージェント」本格展開　同僚AIは「minis」",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163421.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T09:35:06+09:00",
-   "summary": "Googleは9日(米国時間)、企業向けに新しい「Geminiエージェント」の提供をグローバルに拡大すると発表した。Google Workspaceの対象プランから利用可能で、ユーザーのビジネスコンテキストを把握した上で、質問への回答、ナレッジワークの処理、画像やメディアの作成、…"
-  },
-  {
-   "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-   "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T09:05:07+09:00",
-   "summary": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向…"
-  },
-  {
-   "title": "Phonon TTS now speaks 15 languages",
-   "link": "https://huggingface.co/blog/phonon-15-languages",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:00:00+09:00",
-   "summary": ""
-  },
-  {
-   "title": "Accelerating Color’s beta development with open models",
-   "link": "https://huggingface.co/blog/color-speech",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:00:00+09:00",
-   "summary": ""
-  },
-  {
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:00:00+09:00",
-   "summary": ""
-  },
-  {
-   "title": "Firmware Vulnerability Research With Codex",
-   "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T09:00:00+09:00",
-   "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re auth…"
-  },
-  {
-   "title": "AIエージェントのトークン使用量が1年で24倍増に--9つの調査結果",
-   "link": "https://japan.zdnet.com/article/35256117/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T08:47:00+09:00",
-   "summary": "OpenRouterの最新「State of AI」レポートは、エージェントの導入、トークンの予算配分、モデルの選定に関する考え方を変えるものだ。その理由を説明する。"
-  },
-  {
-   "title": "OpenAI、米地域メディアに投資--「記者が独自取材に専念できる時間」をAIで創出へ",
-   "link": "https://japan.cnet.com/article/35256109/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T08:40:00+09:00",
-   "summary": "米ニュースメディアAxiosは米国時間12月9日、OpenAIの資金提供を受け、2027年に地域報道サービス「Axios Local」を米国の新たな14地域に広げると発表した。展開先は計57地域になり、20人分を超える記者の雇用が生まれる見通しだ。"
-  },
-  {
-   "title": "中国政府、AI開発の減速について明言避ける　米AnthropicのCEO発言受け",
-   "link": "https://japan.cnet.com/article/35256110/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T08:30:00+09:00",
-   "summary": "中国外務省の毛寧報道官は現地時間12月8日の定例記者会見で、国連などを通じたAIの安全性を巡る国際協力を支持すると述べた。米Anthropicのダリオ・アモデイCEOの発言を受け、中国も他国と足並みをそろえてAI開発を遅らせる用意があるかと問われたが、明言しなかった。"
-  },
-  {
-   "title": "AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T08:00:00+09:00",
-   "summary": "AIの利用が増えるほど、費用は予算を超える。IDCは、2029年までに大企業のIT部門トップの4割が予算順守ではなく「AIの単位経済性」で評価されるようになると予測する。取締役会から成果1件当たりのコストの説明を求められる前に、IT部門が取るべき4つの行動とは。"
-  },
-  {
-   "title": "AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T08:00:00+09:00",
-   "summary": "Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。"
-  },
-  {
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "source": "Google AI Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:30:00+09:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, …"
-  },
-  {
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:26:39+09:00",
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the …"
-  },
-  {
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:19:32+09:00",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-o…"
-  },
-  {
-   "title": "AIが「自らの将来」を見据えて行動する兆候　OpenAIが研究で確認、検出強化へ",
-   "link": "https://japan.cnet.com/article/35256108/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:10:00+09:00",
-   "summary": "OpenAIは12月8日、訓練中の研究用AIモデルが、自分の未完成の回答を学習に使わないよう求めた事例を発表した。モデルは、自分の行動から将来のAIが何を学ぶかまで考えていた。"
-  },
-  {
-   "title": "AIで削減できるはずの人件費、実は減ってない？　コスト増のカラクリ",
-   "link": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003875/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:00:00+09:00",
-   "summary": "freeeは企業のAI活用のコストと運用実態の調査結果を発表した。76.2％がコストの事前予測を難しいと感じており、効果の定量測定も39.1％にとどまるなど、人的工数を含めた総コストの把握が課題になっている。"
-  },
-  {
-   "title": "ChatGPTとClaudeをSlackとつないだら？　AIを使い倒す先回り仕事術",
-   "link": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T07:00:00+09:00",
-   "summary": "SlackにAIエージェントを招き入れる動きが広がっているが、実際に楽になる業務や注意すべき点などを正しく理解できているだろうか。標準機能の「Slackbot」と外部AIエージェントの「Claude Tag」「ChatGPT dots」を使い込む現場の工夫から、導入の勘所を探る。"
-  },
-  {
-   "title": "年会費「5万円超」でも20代会員「2年で3倍」に　アメックス・ダイナースの牙城を崩した「金属製クレカ」",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
-   "source": "ITmedia ビジネス",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-10T07:00:00+09:00",
-   "summary": "知名度も会員基盤もないまま2016年に日本へ参入した後発のブランド、ラグジュアリーカードは、いかにして富裕層との接点を築いてきたのか。日本法人の菊地望CEOに聞いた。"
-  },
-  {
-   "title": "Meta、さらに安く賢くなった軽量AIモデル「Muse Ember 1.1」",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163418.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T07:00:00+09:00",
-   "summary": "Metaは8日(米国時間)、コスト効率に優れたAIモデル「Muse Ember」の最新バージョン「Muse Ember 1.1」を提供開始した。エージェント、コーディング、マルチモーダル作業のあらゆる面でより性能を向上しながら、タスクあたりのコストは約半分に抑えた。"
-  },
-  {
-   "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T06:50:24+09:00",
-   "summary": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。発見から影響調査、暫定防御策の開発・検証まで米OpenA…"
-  },
-  {
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T06:48:56+09:00",
-   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 thro…"
-  },
-  {
-   "title": "マツダとOpenAI、最上位AI「Astra」で自動車設計　空気抵抗9.3％減の試算",
-   "link": "https://japan.cnet.com/article/35256111/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T06:48:00+09:00",
-   "summary": "OpenAIは12月9日、マツダとAIで設計した自動車部品について、衝突時に初期案の約2倍のエネルギーを吸収できることをシミュレーションで確認したと発表した。車の前部を対象とした空力の実験では、気流のエネルギー損失を抑えると、車全体の空気抵抗がかえって増えるケースも見つかった。"
-  },
-  {
-   "title": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始",
-   "link": "https://japan.cnet.com/article/35256107/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-10T06:20:00+09:00",
-   "summary": "米Googleは12月9日（現地時間）、メールの返信案作成や会議の日程調整など、複数のアプリにまたがる仕事を任せられる法人向け「Geminiエージェント」の世界展開を段階的に始めたと発表した。組織の管理者はAnthropicのAIモデル「Claude」を有効にできる。Google…"
-  },
-  {
-   "title": "Windows 11、ゲームの初回起動が最大10倍速く　新機能がSteamにも対応",
-   "link": "https://japan.cnet.com/article/35256106/",
-   "source": "CNET Japan",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-10T06:20:00+09:00",
-   "summary": "米マイクロソフトは12月9日（現地時間）、Windows 11でPCゲームの初回起動を速める機能について、SteamとEpic Games Storeにも対応を広げる方針を公式ブログで改めて示した。現在はMicrosoft StoreとPC向けXboxアプリが対応しており、利用で…"
-  },
-  {
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T06:17:22+09:00",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-  },
-  {
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T05:53:13+09:00",
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
-  },
-  {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T05:04:30+09:00",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastru…"
-  },
-  {
-   "title": "AI生成UIだとバレる“臭い”8パターン　同じ見た目になる3つの原因と消し方",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T05:00:00+09:00",
-   "summary": "AIに作らせた画面は、なぜひと目で「AI製」だと分かるのか。紫のグラデーション、点滅するバッジ、絵文字付きの見出し。Hacker Newsで注目された「LLM UI Smells」を基に、AI生成UIにありがちな8つのパターンを取り上げ、見た目が似る3つの原因と、AIっぽさを消す…"
-  },
-  {
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T04:14:53+09:00",
-   "summary": ""
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T04:00:00+09:00",
-   "summary": "Anthropic is also releasing a curated page of public artifacts."
-  },
-  {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T03:00:00+09:00",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violen…"
-  },
-  {
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T02:50:19+09:00",
-   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requirin…"
-  },
-  {
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T02:47:47+09:00",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
-  },
-  {
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T02:04:49+09:00",
-   "summary": ""
-  },
-  {
-   "title": "We’re co-designing an AI research assistant for policymakers.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "source": "Google AI Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T02:00:00+09:00",
-   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-  },
-  {
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T02:00:00+09:00",
-   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-  },
-  {
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T01:30:00+09:00",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power c…"
-  },
-  {
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T01:00:00+09:00",
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform futur…"
-  },
-  {
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-10T00:25:26+09:00",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
-  },
-  {
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T23:30:00+09:00",
-   "summary": "Google has launched its own breed of cute little AI helpers."
-  },
-  {
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T23:00:00+09:00",
-   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
-  },
-  {
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T21:00:00+09:00",
-   "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round …"
-  },
-  {
-   "title": "ChatGPT、日本での利用者数は前年比80%増　dots利用は世界2位",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163375.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T20:00:00+09:00",
-   "summary": "OpenAIは9日、2026年の日本におけるChatGPTの利用動向をまとめた特設サイトを公開した。利用データでは、ChatGPTの週間利用者数は前年比で80%以上増加したほか、音声をつかった会話時間は5倍以上、ショッピング関連のメッセージ数は3倍以上に増加するなど、利用規模とと…"
-  },
-  {
-   "title": "How much water and electricity does AI use?",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T18:00:00+09:00",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limit…"
-  },
-  {
-   "title": "OpenAI、AIエージェント「dots」にメールアドレス　メールで作業依頼",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163316.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T17:31:17+09:00",
-   "summary": "OpenAIは8日(米国時間)、ChatGPTの常時稼働型AIエージェント「dots」に専用のメールアドレスを付与できる「dotmail」を提供開始した。メールの送信や転送、CCへの追加を通じてAIエージェントに業務を依頼できる。"
-  },
-  {
-   "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T17:10:00+09:00",
-   "summary": "富士通の国産CPU「モナカ」の性能について、同社CTOは「断トツでNo.1」と自信を見せた。NVIDIAなどの他社CPUに対しても強気だ。CPU事業にかける富士通の覚悟とは。"
-  },
-  {
-   "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
-   "link": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T15:10:03+09:00",
-   "summary": "[セレンディップ・ホールディングス株式会社] セレンディップ・ホールディングス株式会社（本社：愛知県名古屋市中区、代表取締役社長兼CEO 竹内 在 以下、当社）の連結子会社であるセレンディップ・フィナンシャルサービス株式会社（本社：愛知県名古屋市中..."
-  },
-  {
-   "title": "AI上のブランド計測は「一問一答」が主流。でも人はAIと会話する――VeReach、一問一答の評価では施策の順位を見誤ることを論文で示す",
-   "link": "https://prtimes.jp/main/html/rd/p/000000005.000195059.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T15:10:03+09:00",
-   "summary": "[UniConvo株式会社] 東京大学の融合情報学研究から生まれた、AI上のブランド表現を解析する研究者集団VeReach（ヴェーリーチ、運営：UniConvo株式会社、本社：東京都中央区、代表取締役：于 俊威）は、生成AIとの複数ターンの会話の..."
-  },
-  {
-   "title": "【株式会社MUSIN】国内最大級のポータブルオーディオイベント「ポタフェス 2026冬 秋葉原」に出展。最新オーディオ製品を多数展示、MUSINオリジナル新製品をイベント特別価格で販売",
-   "link": "https://prtimes.jp/main/html/rd/p/000000251.000139013.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T15:10:03+09:00",
-   "summary": "[MUSIN] [画像1: https://prcdn.freetls.fastly.net/release_image/139013/251/139013-251-5b84fe64b06ccea23fd0876059298a86-1920x1080.jpg?width=536&…"
-  },
-  {
-   "title": "QommonsAI活用研修を群馬県板倉町（ぐんまけん いたくらまち）で実施 - 幅広い職種・世代の職員が生成AIの基本操作と業務活用を学ぶ",
-   "link": "https://prtimes.jp/main/html/rd/p/000000846.000088829.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T15:10:03+09:00",
-   "summary": "[ポリミル] 生成AIの社会実装を牽引するPolimill株式会社（本社：東京都港区／代表取締役：伊藤あやめ・谷口野乃花）は2026年12月2日、群馬県板倉町の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研修..."
-  },
-  {
-   "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
-   "link": "https://ascii.jp/elem/000/004/458/4458354/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T15:00:00+09:00",
-   "summary": "AWS 環境に反映する前のリリースPRを、Claude（claude-code-action）にレビューさせてみました。Claude が何を根拠に判定しているかと、そのためのPR本文の設計をまとめます。"
-  },
-  {
-   "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T14:33:05+09:00",
-   "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の…"
-  },
-  {
-   "title": "IFMC.を活用した一般医療機器の商品化支援へ本格参入",
-   "link": "https://prtimes.jp/main/html/rd/p/000000042.000019838.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T14:15:22+09:00",
-   "summary": "[株式会社リグア] 温泉由来ミネラル「IFMC.」を全アイテムに採用。新設の医療機器一般的名称における「公開第一号」*1となるメモリアルTシャツを含む新ブランドをＩ-ｎｅが発売 株式会社リグア（本社：大阪市中央区、代表取締役社..."
-  },
-  {
-   "title": "【ROXX】人材紹介会社向け送客サービス「Zキャリア集客サービス」において「面談予約機能」の提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000229.000018129.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T14:15:22+09:00",
-   "summary": "[株式会社ROXX] 株式会社ROXX（本社：東京都新宿区、代表取締役社長：中嶋汰朗、東証グロース：241A、以下 ROXX）は、人材紹介会社向けの送客サービス「Zキャリア集客サービス」において、「面談予約機能」の提供を開始いたしま..."
-  },
-  {
-   "title": "ChatGPTの「dots」に専用メールアドレスを付与可能に　OpenAIが新機能",
-   "link": "https://japan.cnet.com/article/35256065/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T14:10:00+09:00",
-   "summary": "OpenAIは12月8日、ChatGPTのAIアシスタント「dots」に、専用アドレス宛てのメールで作業を頼める機能を発表した。ChatGPT ProとBusiness向けに世界各地で順次提供を始めた。同社の公式ヘルプによると、Plusにも近日提供する予定だ。"
-  },
-  {
-   "title": "iPhoneでも高性能AIが動く？　AIモデルの容量を約7割削減する新技術",
-   "link": "https://ascii.jp/elem/000/004/459/4459384/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T14:00:00+09:00",
-   "summary": "AIモデルの容量をおよそ7割削減しても、ほぼ同等の性能を維持できる技術ができたという。"
-  },
-  {
-   "title": "アンソロピック、Claudeにおける暗号解読利用を禁止",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163183.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T14:00:00+09:00",
-   "summary": "Anthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。"
-  },
-  {
-   "title": "エーザイとWellmira、AI健康アプリ「カロママ プラス」で脳の健康を意識した食生活支援サービスの提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000042.000063841.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T13:41:48+09:00",
-   "summary": "[エーザイ株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/63841/42/63841-42-c16d30e72d5ba89833f14d49ff038766-3683x778.png?width=536&amp…"
-  },
-  {
-   "title": "ディスカバリーズ、「製造業向け暗黙知 AI ソリューション」の提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000109.000025504.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:15:20+09:00",
-   "summary": "[ディスカバリーズ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/25504/109/25504-109-3333df55b76144977375c47c5bb520a8-800x250.png?width=5…"
-  },
-  {
-   "title": "Microsoft「AIの安全対策は待ったなし」　5つの提言",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163184.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T13:12:21+09:00",
-   "summary": "Microsoftは8日(米国時間)、AIの安全性確保に向けた5つの提言を盛り込んだホワイトペーパーを公開した。危険性の高いAIの開発・利用に対する法的制限や、最先端AIモデルに対する政府による安全性評価などを提案。米連邦議会に対し、2027年上半期に超党派で包括的なAI安全法制…"
-  },
-  {
-   "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。"
-  },
-  {
-   "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000888.000053344.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[株式会社アイスマイリー] [画像1: https://prcdn.freetls.fastly.net/release_image/53344/888/53344-888-dbc3fb58fdf78aa0a6c0c908ea5029a3-658x346.png?width=53…"
-  },
-  {
-   "title": "部活動・クラブ活動のデータ管理とチームのコミュニケーションを支えるAtleta（アトレータ）が、サービス開始から10年、累計導入チーム2,300を突破",
-   "link": "https://prtimes.jp/main/html/rd/p/000000027.000161184.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[クライムファクトリー株式会社] ～10周年記念ロゴを発表、ご契約中の全チームへ記念ノベルティをお届け～選手のデータ管理とチームのコミュニケーションを支えるプラットフォーム「Atleta（アトレータ）..."
-  },
-  {
-   "title": "USCPA(米国公認会計士)試験に特化したAIサービス「論点質問AI」を提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000224.000080248.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[FINAC株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/80248/224/80248-224-60777098c9cc893e8aa31ca9b8142174-2678x1504.jpg?width=53…"
-  },
-  {
-   "title": "リテールメディア「ARUTANA」、参画ホームセンターの業界売上カバー率60％突破を記念し「ホームセンター業種パッケージ」を期間限定で提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000424.000002473.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[DearOne] 株式会社NTTドコモのマーケティングソリューション領域における新規事業型子会社である株式会社DearOne（本社：東京都港区、代表取締役社長：河野 恭久、以下：DearOne）は、リテールメディアプラットフォーム「A..."
-  },
-  {
-   "title": "NTTデータ「Data Enablement Suite(TM)」を通じて営業AIエージェント「Stockwork」を提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000025.000167026.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[株式会社MEDIUM] [画像: https://prcdn.freetls.fastly.net/release_image/167026/25/167026-25-5a9402f093956fd21e4f9f8fea109c11-2560x1440.png?width=53…"
-  },
-  {
-   "title": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携",
-   "link": "https://prtimes.jp/main/html/rd/p/000000096.000025653.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[グッドフェローズ] [画像1: https://prcdn.freetls.fastly.net/release_image/25653/96/25653-96-3bcc4225c3109203565c54605edf99d2-1200x630.png?width=536&am…"
-  },
-  {
-   "title": "エーピーコミュニケーションズ、Datadogを活用した「クラウドSOCサービス」を提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000170.000002508.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[株式会社エーピーコミュニケーションズ] 株式会社エーピーコミュニケーションズ（本社：東京都千代田区、代表取締役：内田武志、以下「当社」）は、2026年12月9日より、Datadogを活用した「クラウドSOCサービス」の提供を開始します。 本サービスは、AI..."
-  },
-  {
-   "title": "Bluefield Energy、グッドフェローズと太陽光発電所のFIP転換で業務提携",
-   "link": "https://prtimes.jp/main/html/rd/p/000000054.000174524.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[Bluefield Energy株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/174524/54/174524-54-b7c511673030e2d99d27bcdd9ef400f4-1200x630.png…"
-  },
-  {
-   "title": "ケアネットとニヒンメディアが独占的業務提携",
-   "link": "https://prtimes.jp/main/html/rd/p/000000056.000125754.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[株式会社ケアネット] [画像1: https://prcdn.freetls.fastly.net/release_image/125754/56/125754-56-43f54eede476dc59938f76d2f0b22926-2400x1260.png?width=53…"
-  },
-  {
-   "title": "アダストリアが手掛ける「AMERICAN RAG CIE」の旗艦店が中目黒の新施設「Nakame Village」に12月24日（木）オープン！ファッション・カルチャー・食が交差する新たな拠点を創出",
-   "link": "https://prtimes.jp/main/html/rd/p/000003396.000001304.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T13:00:00+09:00",
-   "summary": "[株式会社アンドエスティHD] [画像1: https://prcdn.freetls.fastly.net/release_image/1304/3396/1304-3396-12f409fab4b6c1f6f210da3d07955424-1920x1280.jpg?widt…"
-  },
-  {
-   "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T12:54:59+09:00",
-   "summary": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。"
-  },
-  {
-   "title": "トイレでポイ活！トイレ情報の投稿でポイントが貯まる 「トイレポイント」サービス開始",
-   "link": "https://ascii.jp/elem/000/004/459/4459417/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T12:53:32+09:00",
-   "summary": "トイレでポイ活！トイレ情報の投稿でポイントが貯まる 「トイレポイント」サービス開始"
-  },
-  {
-   "title": "収納にもレシピを！みんなの収納アイデアが集まるSNS「SHUNODIA（シュノディア）」β版を公開",
-   "link": "https://ascii.jp/elem/000/004/459/4459418/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T12:50:00+09:00",
-   "summary": "収納にもレシピを！みんなの収納アイデアが集まるSNS「SHUNODIA（シュノディア）」β版を公開"
-  },
-  {
-   "title": "インスタに「テレビ」アプリ　日本でスタート",
-   "link": "https://www.watch.impress.co.jp/docs/news/2163158.html",
-   "source": "Impress Watch",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T12:49:37+09:00",
-   "summary": "Metaは8日(米国時間)、「Instagram」のテレビ専用アプリを、日本を含む7カ国で新たに提供開始したと発表した。Apple TV、Google TV、Amazon Fire TVの各プラットフォームにて、アプリを追加すると利用できる。"
-  },
-  {
-   "title": "Canva、新AIエージェント「Cora」を公開　無料版でも利用可能に",
-   "link": "https://japan.cnet.com/article/35256063/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T12:40:00+09:00",
-   "summary": "Canvaが新AIエージェント「Cora」を公開した。文書やスライド、SNS投稿を作成でき、AIが生成したデザインは細部まで編集可能だ。"
-  },
-  {
-   "title": "スマホとPCをつなぐ2in1 USBメモリ、エレコムが4容量で発売",
-   "link": "https://ascii.jp/elem/000/004/459/4459197/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T12:15:00+09:00",
-   "summary": "エレコムが、USB Type-CとUSB-Aの2コネクターを搭載したコンパクトUSBメモリを12月上旬に発売する。スマートフォンとパソコンの両対応で、4容量展開、オープン価格、ELECOM EXtorage Plusや2種類のセキュリティソフトに対応する製品だ。"
-  },
-  {
-   "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T12:00:00+09:00",
-   "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研…"
-  },
-  {
-   "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
-   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T12:00:00+09:00",
-   "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は…"
-  },
-  {
-   "title": "マンガアプリ「ゼブラック」が7周年！人気作品の無料話大増量やまとめ買いのコインバックなど、感謝を込めた記念キャンペーンを12月9日(水)から開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000136.000038982.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T12:00:00+09:00",
-   "summary": "[Link-Uグループ株式会社] 株式会社集英社（本社：東京都千代田区）と株式会社Link-U Technologies（本社：東京都千代田区）が共同運営する総合電子書店「ゼブラック」は、サービス開始7周年を記念し、2026年12月9日(水)～2027年1月31日(日..."
-  },
-  {
-   "title": "Claude、過去の天文画像から新たな準惑星候補を発見　たった5時間弱で",
-   "link": "https://japan.cnet.com/article/35256053/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T11:55:00+09:00",
-   "summary": "米Anthropicは12月8日、生成AI「Claude」を使い、公開観測データから海王星の外側を回る準惑星候補を見つけた事例を発表した。カナダ・トロント大学の博士課程に在籍するNolan Koblischke氏が探索を依頼した。軌道の推定に使っていなかった日本のすばる望遠鏡の過…"
-  },
-  {
-   "title": "「ChatGPT」に不動産仲介向け新機能　顧客専用の物件サイトも作成",
-   "link": "https://japan.cnet.com/article/35256057/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-09T11:48:00+09:00",
-   "summary": "米OpenAIは12月8日、物件の紹介文を下書きしたり、候補物件を比較したりできる住宅仲介業者向けのChatGPT拡張機能「Real Estate Agent」を発表した。顧客への連絡文の下書きや、取引の期限の整理にも使える。"
-  },
-  {
-   "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T11:39:28+09:00",
-   "summary": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。"
-  },
-  {
-   "title": "｢スマホが普及しても駅や公園の時計はなぜ減らない？｣大手3社が寡占する特異市場でシチズンが放つ新たな一手 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966508?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T11:30:00+09:00",
-   "summary": "スマートフォン全盛の今でも､公園や駅に設備時計が増え続けている理由をご存じでしょうか？特異な寡占市場に挑む新製品の登場と戦略をご紹介します。"
-  },
-  {
-   "title": "“ChatGPT専用メアド”取得可能に　「dots」が送受信を代理　有料ユーザー向け",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T11:29:28+09:00",
-   "summary": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。"
-  },
-  {
-   "title": "Meta、軽量AI「Muse Ember 1.1」公開　12月15日まで無料",
-   "link": "https://japan.cnet.com/article/35256048/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T11:15:00+09:00",
-   "summary": "MetaがコーディングやAIエージェント向けの軽量モデル「Muse Ember 1.1」を公開した。12月15日まで無料で、通常のAPI料金は入力・出力ともに前バージョンより30％安い。"
-  },
-  {
-   "title": "アプリの実演から動画編集まで、Codexにお任せ　新プラグイン「Capture」",
-   "link": "https://japan.cnet.com/article/35256052/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-09T11:05:00+09:00",
-   "summary": "米OpenAIは12月8日（日本時間）、開発支援ツール「Codex」でアプリの動作を録画・編集し、共有用のデモ動画を作るプラグイン「Capture」を発表した。見せたい操作を文章で伝えると、Codexがアプリを操作して記録する。スクリーンショットも作成できる。"
-  },
-  {
-   "title": "LINEヤフー、新地図サービス「Maproom」 記事やSNSからマップを生成",
-   "link": "https://www.watch.impress.co.jp/docs/news/2162293.html",
-   "source": "Impress Watch",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-09T11:00:00+09:00",
-   "summary": "LINEヤフーは9日、新たな地図サービス「Maproom」を公開した。これまでの地図アプリとは異なり、Webページからマップを生成し、「人と情報の新たな接点」を目指す。iOSとAndroidアプリを提供開始した。"
   }
  ]
 }
