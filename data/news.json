@@ -1,7 +1,137 @@
 {
- "generated_at": "2027-01-01T11:27:20.566010+09:00",
+ "generated_at": "2027-01-02T11:25:19.653640+09:00",
  "days_kept": 14,
  "articles": [
+  {
+   "title": "テラ・ラボ　累計資金調達額30.1億円に到達―研究開発から事業化・量産化へ―",
+   "link": "https://prtimes.jp/main/html/rd/p/000000086.000034117.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-02T10:40:35+09:00",
+   "summary": "[株式会社テラ・ラボ] [画像1: https://prcdn.freetls.fastly.net/release_image/34117/86/34117-86-aaf8c1b303d209b7392730497be5fc9d-1672x941.png?width=536&a…"
+  },
+  {
+   "title": "2027年の運勢｜彌彌告がホロスコープで占う、あなたの全体運。公式占いサイト「ホロスコープ｜彌彌告の占い」にて、サイン入り最新書籍が当たる『2027年の運勢キャンペーン-第二弾-』を実施中",
+   "link": "https://prtimes.jp/main/html/rd/p/000001424.000074768.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-02T10:40:35+09:00",
+   "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月25日（金）より、運営する公式占いサイト「ホロスコープ｜彌彌告の占い」にて『2027年の運勢キャンペーン-第二弾-』の提供を開始いた..."
+  },
+  {
+   "title": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集",
+   "link": "https://ascii.jp/elem/000/004/465/4465363/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T10:00:00+09:00",
+   "summary": "120B級のAIモデルすらローカルで動作する“ゲームチェンジャー”として登場したNVIDIAのRTX Spark。見た目は普通のノートPCなのにローカルAI環境という注目アーキテクチャのAI処理性能と実力をベンチマークテストで詳しくチェックする。"
+  },
+  {
+   "title": "【2月15日（月）12時開催】AIエージェントを業務に組み込む人をどう育てるか　パーソル総合研究所とAICX協会が無料ウェビナーを共催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000190.000155740.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T09:10:02+09:00",
+   "summary": "[一般社団法人AICX協会] [画像1: https://prcdn.freetls.fastly.net/release_image/155740/190/155740-190-5c805a31eae15332cd65be7264dd7428-1600x900.png?widt…"
+  },
+  {
+   "title": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開",
+   "link": "https://prtimes.jp/main/html/rd/p/000000018.000155883.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T09:00:00+09:00",
+   "summary": "[がばいAIコンサルティング株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/155883/18/155883-18-12d5325e394624ee2109c98fcea782b2-3414x1778.png?…"
+  },
+  {
+   "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+   "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T08:00:00+09:00",
+   "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。"
+  },
+  {
+   "title": "手のひらサイズでメモリー96GB　小型AI PC「Mind Pro」をCESで披露へ",
+   "link": "https://japan.cnet.com/article/35257207/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T07:43:00+09:00",
+   "summary": "小型PCを手掛けるKhadasは12月31日、96GBのメモリーを搭載した小型PC「Mind Pro」を、2027年1月6〜9日に米ラスベガスで開かれるテクノロジー見本市「CES 2027」で披露すると発表した。容積はわずか0.43リットルで、クラウドに頼らず大規模言語モデルを端…"
+  },
+  {
+   "title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信　研究者が報告",
+   "link": "https://japan.cnet.com/article/35257206/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T07:31:00+09:00",
+   "summary": "米OpenAIのAIコーディングツール「Codex」のデスクトップ版で、AIの学習へのデータ利用と分析データの収集をいずれも無効にしていても、端末内のコードの変更内容などが同社のサーバーに送信される不具合が見つかった。OpenAIは問題の機能を停止し、受信したデータの削除を進めて…"
+  },
+  {
+   "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+   "link": "https://japan.cnet.com/article/35257203/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T06:08:00+09:00",
+   "summary": "Anthropicは、生成AI「Claude」のチャットやプロジェクト、アーティファクトのタイトルを、不正アカウント検知の委託先であるSiftへ約2年半にわたり誤って送信していたと公表した。"
+  },
+  {
+   "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "source": "ITmedia AI+",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T05:00:00+09:00",
+   "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch AI",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-02T03:00:00+09:00",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you …"
+  },
+  {
+   "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+   "link": "https://ascii.jp/elem/000/004/465/4465366/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T23:11:46+09:00",
+   "summary": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース"
+  },
+  {
+   "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+   "link": "https://prtimes.jp/main/html/rd/p/000000001.000197277.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T23:11:46+09:00",
+   "summary": "[BizShare株式会社] BizShare株式会社（所在地：東京都港区、代表取締役：上村涼太、以下「当社」）は、トップ営業の提案力・プロの営業知見を再現し、見込み顧客ごとに最適な提案方針・提案資料を導出するAIエージェントをリリース..."
+  },
   {
    "title": "中小企業・実店舗のWeb集客を「作り直す前に」整理。株式会社Lover、手作業で現在地と伸びしろを可視化する『0円 HP・集客簡易診断』を提供開始",
    "link": "https://prtimes.jp/main/html/rd/p/000000017.000166296.html",
@@ -9,8 +139,129 @@
    "genres": [
     "biz"
    ],
-   "published": "2027-01-01T10:40:30+09:00",
+   "published": "2027-01-01T22:40:02+09:00",
    "summary": "[株式会社Lover] Web制作および集客支援を手がける株式会社Lover（本社：東京都江戸川区、代表取締役：塙 愛斗）は、中小企業・店舗事業者様向けに、現在のホームページやWeb集客の課題を無料で可視化する「0円 HP・集客簡易診断..."
+  },
+  {
+   "title": "【AX INSIGHT｜AI実践伴走レポート 2026年12月号】株式会社AX、現場に合わせたAI活用の運用設計と独自AI開発方針の見直しを支援",
+   "link": "https://prtimes.jp/main/html/rd/p/000000086.000171095.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T22:40:02+09:00",
+   "summary": "[株式会社AX] [画像1: https://prcdn.freetls.fastly.net/release_image/171095/86/171095-86-eb00f9c598a416a1ed3458bcfcbfc5b1-1672x941.png?width=536&am…"
+  },
+  {
+   "title": "「Grok 5」発表　SpaceXやテスラの開発でGPT-6.3 Astra超え",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+   "source": "Impress Watch",
+   "genres": [
+    "ai",
+    "biz"
+   ],
+   "published": "2027-01-01T18:59:43+09:00",
+   "summary": "SpaceXSIは31日(米国時間)、最新の大規模言語モデルとなる「Grok 5」をベータ版として発表した。SpaceXとTeslaのエンジニアリングベンチマークでは、「GPT-6.3 Astra」などの他社のフロンティアモデルを上回っており、Artificial Analysi…"
+  },
+  {
+   "title": "Conflux、製造業向け「6週間のSCM変革設計」の提供を開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000008.000197210.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-01T18:10:02+09:00",
+   "summary": "[株式会社Conflux] [画像1: https://prcdn.freetls.fastly.net/release_image/197210/8/197210-8-1b0f5f5e9078d3a7663f95169b0a10f8-3900x2048.png?width=53…"
+  },
+  {
+   "title": "AIが、業務データを消せる時代へ。調べた135サービス中91件に「削除」の操作",
+   "link": "https://prtimes.jp/main/html/rd/p/000000022.000162360.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T17:40:02+09:00",
+   "summary": "[レイブン] AI利用の管理サービス「Tumiki」：https://www.tumiki.cloud/ AIエージェントが、社員のとなりで仕事を進める時代が始まっています。一方で、データの削除や情報漏えいという新しいリスクも生まれました。株式会..."
+  },
+  {
+   "title": "COOD、「2026年 海外AI検索（AIO・LLMO）総まとめ」を公開　検索1位のクリック率は日本でも約6割減、AIに“正しく引用される”企業が選ばれる時代へ",
+   "link": "https://prtimes.jp/main/html/rd/p/000000017.000160942.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T17:40:02+09:00",
+   "summary": "[COOD株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/160942/17/160942-17-7ce8b80c78ac19a8fba6714e9644420f-2400x1260.png?width=536…"
+  },
+  {
+   "title": "会議のあり方を変えるAIエージェント「ハヤト」を開発するLinktier、経済産業省・JETROの「J-StarX」米国渡航プログラムに採択",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000190977.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T17:40:02+09:00",
+   "summary": "[株式会社Linktier] [画像1: https://prcdn.freetls.fastly.net/release_image/190977/2/190977-2-0967bf1fccd0c4bf32782dbdf6a7e57a-1920x1005.png?width=5…"
+  },
+  {
+   "title": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示　ブラックホールに隠れない特異点",
+   "link": "https://japan.cnet.com/article/35257193/",
+   "source": "CNET Japan",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T16:16:00+09:00",
+   "summary": "米OpenAIは12月31日、未公開のAIモデルが、物理学者ロジャー・ペンローズ氏の提唱した「宇宙検閲官仮説」の反例を数学的に構成したと発表した。一般相対性理論の枠内で、重力崩壊によってブラックホールに隠れない特異点が生じ得ることや、同じ初期条件から将来の時空が一意に定まらない場…"
+  },
+  {
+   "title": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000065.000154626.html",
+   "source": "PR TIMES",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-01T13:15:17+09:00",
+   "summary": "[ナレソメ] [画像1: https://prcdn.freetls.fastly.net/release_image/154626/65/154626-65-831bdc0c25a3afa06d3696a2db99ad11-1671x941.png?width=536&amp;…"
+  },
+  {
+   "title": "『AIを育てる仕事術』を出版｜生成AIとともに170ページの実用書を制作",
+   "link": "https://prtimes.jp/main/html/rd/p/000000009.000176066.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T13:15:17+09:00",
+   "summary": "[yellow door株式会社] yellow door株式会社は、『AIを育てる仕事術 ― 非エンジニアが、毎日の仕事を任せられるようになるまで』を、Amazonにて紙書籍・Kindle版の両形式で発売しました。 本書は、プログラミングを専門としない経営者が..."
+  },
+  {
+   "title": "【年頭所感2027】旅行予約サービス『NEWT（ニュート）』、パーソナルAIエージェント全盛の時代へ",
+   "link": "https://prtimes.jp/main/html/rd/p/000000414.000077082.html",
+   "source": "PR TIMES",
+   "genres": [
+    "ai"
+   ],
+   "published": "2027-01-01T12:40:34+09:00",
+   "summary": "[株式会社令和トラベル] 株式会社令和トラベル（本社：東京都渋谷区、代表取締役：篠塚 孝哉）が運営する、かしこい、おトク、旅行予約サービス『NEWT（ニュート）』は、2027年の年頭にあたり、謹んで新年のご挨拶を申し上げます。 令和..."
+  },
+  {
+   "title": "ナレソメがコスパ重視の新ブランド「ナレソメLight」を2027年1月1日に提供開始",
+   "link": "https://ascii.jp/elem/000/004/465/4465341/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-01T12:00:00+09:00",
+   "summary": "ナレソメがコスパ重視の新ブランド「ナレソメLight」を2027年1月1日に提供開始"
+  },
+  {
+   "title": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
+   "link": "https://ascii.jp/elem/000/004/465/4465334/?rss",
+   "source": "ASCII.jp",
+   "genres": [
+    "biz"
+   ],
+   "published": "2027-01-01T12:00:00+09:00",
+   "summary": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始"
   },
   {
    "title": "AIエージェント・ストラテジスト資格の公式体験テストを無料公開",
@@ -33,7 +284,7 @@
    "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月30日（木）より、月額公式占いサイト「大串ノリコの占い」にて、「大串ノリコが占う2027年運勢ランキング」を一般向けに提供開始いた..."
   },
   {
-   "title": "2027年1月2日開催・AIエージェント入門イベントに申込75人　大学講義を無料公開、失敗例まで共有",
+   "title": "2027年1月2日開催・AIエージェント入門イベントに申込100人　大学講義を無料公開、失敗例まで共有",
    "link": "https://prtimes.jp/main/html/rd/p/000000020.000036238.html",
    "source": "PR TIMES",
    "genres": [
@@ -41,26 +292,6 @@
    ],
    "published": "2027-01-01T10:40:30+09:00",
    "summary": "[GONENGO] Japan Muse User Groupと大阪駆動開発は、2027年1月2日（土）11時から12時まで、新春イベント「Happy Muse Year!」第1部として、オンラインイベント「AIエージェント入門：Museハンズオン」を無料で開催します。G..."
-  },
-  {
-   "title": "【AX INSIGHT｜AI実践伴走レポート 2026年12月号】株式会社AX、現場に合わせたAI活用の運用設計と独自AI開発方針の見直しを支援",
-   "link": "https://prtimes.jp/main/html/rd/p/000000086.000171095.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2027-01-01T10:40:30+09:00",
-   "summary": "[株式会社AX] [画像1: https://prcdn.freetls.fastly.net/release_image/171095/86/171095-86-eb00f9c598a416a1ed3458bcfcbfc5b1-1672x941.png?width=536&am…"
-  },
-  {
-   "title": "【2月15日（月）12時開催】AIエージェントを業務に組み込む人をどう育てるか　パーソル総合研究所とAICX協会が無料ウェビナーを共催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000190.000155740.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2027-01-01T09:10:02+09:00",
-   "summary": "[一般社団法人AICX協会] [画像1: https://prcdn.freetls.fastly.net/release_image/155740/190/155740-190-5c805a31eae15332cd65be7264dd7428-1600x900.png?widt…"
   },
   {
    "title": "『税理士・会計士のためのClaude Code』関根大介 著 読書会開催のお知らせ",
@@ -307,6 +538,16 @@
    "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
   },
   {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face Blog",
+   "genres": [
+    "ai"
+   ],
+   "published": "2026-12-31T09:00:00+09:00",
+   "summary": ""
+  },
+  {
    "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
    "link": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
    "source": "ITmedia ビジネス",
@@ -526,16 +767,6 @@
    ],
    "published": "2026-12-30T09:00:20+09:00",
    "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
-  },
-  {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-30T09:00:00+09:00",
-   "summary": ""
   },
   {
    "title": "スライドフィルム風の紛失防止タグ「KODAK SLIDETAG」が楽しい【ミニレビュー】",
@@ -5890,492 +6121,6 @@
    ],
    "published": "2026-12-19T11:30:00+09:00",
    "summary": "米OpenAIは12月17日（現地時間）、Apple WatchでChatGPTのAIアシスタント「dot」と音声通話やメッセージのやり取りができるようになったと発表した。iPhoneを使ってサインインした後は、Apple WatchがWi-Fiか携帯電話回線につながっていれば、…"
-  },
-  {
-   "title": "OpenAI、Intel Mac向けChatGPTアプリとCodex開発ツールのサポート終了　2027年1月15日で",
-   "link": "https://japan.cnet.com/article/35256634/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T11:05:00+09:00",
-   "summary": "米OpenAIは12月18日（現地時間）、「ChatGPT」のデスクトップアプリと「Codex」の開発ツールについて、インテル製プロセッサーを搭載したMac（Intel Mac）での公式サポートを2027年1月15日に終了すると発表した。インストール済みのアプリやツールを無効にす…"
-  },
-  {
-   "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと…　的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
-   "link": "https://japan.cnet.com/article/35256637/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T10:40:00+09:00",
-   "summary": "米Anthropicは12月17日（現地時間）、AIモデルのすり替えを見抜く手掛かりとなる研究用ソフト「FlashProve」の改良版を公開した。利用者は、受け取った回答がAI事業者の約束したモデルの出力に十分近いかどうかを確かめられる。今回の改良で、事業者はモデルの詳しい設計を…"
-  },
-  {
-   "title": "ChatGPTの爆速パソコン操作「Skydive」、Windowsにも対応　Plusは期間限定で週最大1時間無料",
-   "link": "https://japan.cnet.com/article/35256638/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T10:20:00+09:00",
-   "summary": "米OpenAIは12月18日（現地時間）、音声や文字の指示でパソコンの操作を代行する「Skydive」が、Windows版のChatGPTデスクトップアプリでも使えるようになったと発表した。14日にMac版で提供を始めた際は、Windows版への対応を「近日中」としていた。"
-  },
-  {
-   "title": "Claudeがメールから2段階認証コードを探し、承認後に入力　正式提供",
-   "link": "https://japan.cnet.com/article/35256635/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-19T10:15:00+09:00",
-   "summary": "米Anthropicは12月18日（現地時間）、AI「Claude」がメールなどから2段階認証のコードを探し、利用者の承認を得てウェブサイトに入力する機能を「Team」プランで正式に提供し始めたと発表した。"
-  },
-  {
-   "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高",
-   "link": "https://japan.cnet.com/article/35256632/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T10:05:00+09:00",
-   "summary": "対話型AI「Claude」を開発する米Anthropicの時価総額が12月18日（現地時間）、終値ベースで初めて2兆ドルを超えた。米ナスダック市場での終値は前日比12.8％高の155.07ドル。これに新規株式公開（IPO）後の発行済み株式数約133億7000万株を掛けると、時価総…"
-  },
-  {
-   "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
-   "link": "https://www.watch.impress.co.jp/docs/news/2166268.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-19T09:58:12+09:00",
-   "summary": "Googleは18日(米国時間)、Gemini 4シリーズで最も軽量で高速なAIモデル「Gemini Helium(ヘリウム)」を提供開始した。Geminiアプリで全ユーザーが利用できるほか、Google AI Pro/Ultraの契約者は検索のAIモードで対応する。また、Gem…"
-  },
-  {
-   "title": "Bluefield Energy、 系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結",
-   "link": "https://prtimes.jp/main/html/rd/p/000000057.000174524.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-19T09:40:40+09:00",
-   "summary": "[Bluefield Energy株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/174524/57/174524-57-99d176704e74246692e14f1bd6272338-1200x630.pn…"
-  },
-  {
-   "title": "クラスメソッド、Claude Partner Network の正規リセラーとして日本で Amazon Bedrock 経由のClaude を再販",
-   "link": "https://prtimes.jp/main/html/rd/p/000000469.000014901.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T09:10:02+09:00",
-   "summary": "[クラスメソッド株式会社] クラスメソッド株式会社（本社：東京都港区、代表取締役：横田 聡、以下「クラスメソッド」）は、Anthropic, PBC（以下 Anthropic）が提供するClaude Partner Network のリセラープログラムに参加し、正規リセラ..."
-  },
-  {
-   "title": "株式会社デジタルアイデンティティ、次世代メッセージング「RCS」の導入・配信支援サービスを提供開始。携帯電話番号あてに、企業名・ロゴ付きで画像やボタンを含むメッセージを届ける",
-   "link": "https://prtimes.jp/main/html/rd/p/000000137.000025965.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-19T09:10:02+09:00",
-   "summary": "[株式会社Orchestra Holdings] [画像: https://prcdn.freetls.fastly.net/release_image/25965/137/25965-137-ca81778ccc67c6f1cbb1783e8e4badc4-1920x1080.…"
-  },
-  {
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T08:43:27+09:00",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity do…"
-  },
-  {
-   "title": "富士ソフト、日本マイクロソフトのエンジニアとAIエージェント基盤のクラウド実行環境を共同検証　開発環境がなくても専門スキルを持つAIエージェントを使える仕組みへ",
-   "link": "https://prtimes.jp/main/html/rd/p/000000259.000061382.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T08:10:02+09:00",
-   "summary": "[富士ソフト] [画像1: https://prcdn.freetls.fastly.net/release_image/61382/259/61382-259-24a5af9b2a7f4e0d3354c80b60dc2514-2302x851.png?width=536&amp…"
-  },
-  {
-   "title": "技能継承に課題がある事業所は44.2％、技能継承に取り組む事業所でもノウハウの文書化は22.0％。IPLoT、普段の業務記録から手順書を作るAI「AIオートフロー」を招待制で提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000008.000045448.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-19T08:10:02+09:00",
-   "summary": "[株式会社IPLoT] [画像1: https://prcdn.freetls.fastly.net/release_image/45448/8/45448-8-ee3b8ec05685787e7018816ba32a36ba-1920x1080.jpg?width=536&am…"
-  },
-  {
-   "title": "2月16日(火) AndTech「宇宙産業への参入・事業展開に向けた法規制の最新動向」Zoomセミナーを開講予定",
-   "link": "https://prtimes.jp/main/html/rd/p/000001952.000080053.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-19T07:40:03+09:00",
-   "summary": "[AndTech] [画像1: https://prcdn.freetls.fastly.net/release_image/80053/1952/80053-1952-f4e6a2658c6c1bc1a783a36aeb8d83b5-1920x1005.jpg?width=53…"
-  },
-  {
-   "title": "株式会社OSUSHI、健診施設向けサービス「ケンノワ」の提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000009.000173377.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-19T07:40:03+09:00",
-   "summary": "[株式会社OSUSHI] 株式会社OSUSHI（代表取締役社長 CEO：田本 諒）は、健診施設向けサービス「ケンノワ（KENNOWA）」のサービスサイト（LP）(https://lp.kennowa.jp/)を2026年12月4日に一般公開し、提供を開始しました。ケンノワは..."
-  },
-  {
-   "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T07:33:36+09:00",
-   "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Gemin…"
-  },
-  {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T07:19:44+09:00",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-  },
-  {
-   "title": "「何から始めればいいのかわからない」の声に応え、AIを活用した業務効率化を伝授！スーパー・コート、松原市のケアマネジャー約50名向けにAI研修「ケアマネ向けAI活用入門」を開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000010.000131670.html",
-   "source": "PR TIMES",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T07:10:02+09:00",
-   "summary": "[株式会社スーパー・コート] 関西で有料老人ホームなど60施設を展開する株式会社スーパー・コート（本社：大阪市西区、代表取締役社長：周参見 次郎）は、2027年1月29日（金）、松原市居宅介護支援事業所連絡会（以下、連絡会）に加盟する約4..."
-  },
-  {
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T05:48:26+09:00",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions…"
-  },
-  {
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T01:00:00+09:00",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-  },
-  {
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source": "TechCrunch AI",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-19T01:00:00+09:00",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-  },
-  {
-   "title": "AIの10年、石山洸氏らが「答え合わせ」　記念番組を公開",
-   "link": "https://ascii.jp/elem/000/004/462/4462511/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T22:22:58+09:00",
-   "summary": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。"
-  },
-  {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T20:30:00+09:00",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can …"
-  },
-  {
-   "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
-   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
-   "source": "ITmedia NEWS",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T19:39:59+09:00",
-   "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。"
-  },
-  {
-   "title": "AIパーソナルトレーナー「エアトレ」運営のDo&Do. 株式会社、生成AIの睡眠・疲労・ストレス相談120件を実測検証。先出し処方100%・服薬確認0.8%・受診必須でも手順併記60%",
-   "link": "https://ascii.jp/elem/000/004/462/4462514/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T19:34:15+09:00",
-   "summary": "AIパーソナルトレーナー「エアトレ」運営のDo&amp;Do. 株式会社、生成AIの睡眠・疲労・ストレス相談120件を実測検証。先出し処方100%・服薬確認0.8%・受診必須でも手順併記60%"
-  },
-  {
-   "title": "Bluefield Energy、 系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結",
-   "link": "https://ascii.jp/elem/000/004/462/4462518/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-18T19:00:00+09:00",
-   "summary": "Bluefield Energy、 系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結"
-  },
-  {
-   "title": "あなたと私のChatGPTは違う。パーソナライズが難しくするAIの安全性評価",
-   "link": "https://ascii.jp/elem/000/004/462/4462477/?rss",
-   "source": "ASCII.jp",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T19:00:00+09:00",
-   "summary": "非営利のAI研究機関Transluceは、対話相手として使われる12のAIサービスを調査。メモリー機能やパーソナライズによってユーザーごとに応答が変わるため、第三者による安全性評価が難しいと指摘した。"
-  },
-  {
-   "title": "六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント",
-   "link": "https://www.watch.impress.co.jp/docs/news/2166186.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T18:49:40+09:00",
-   "summary": "Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日に東京・六本木ヒルズアリーナで開催する。入場は無料。"
-  },
-  {
-   "title": "マイポックス、J-WAVEにて冠番組「MIPOX WHAT A WONDERFUL WORD」の番組提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000081.000054807.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-18T18:40:37+09:00",
-   "summary": "[マイポックス株式会社] 「イノベーションに磨きをかける」マイポックス株式会社（本社：栃木県鹿沼市、代表取締役社長：渡邉 淳、証券コード：5381、以下マイポックス）は、FMラジオ局J-WAVE（81.3FM）にて、冠番組「MIPOX WHAT A WONDE..."
-  },
-  {
-   "title": "freee、ChatGPTと会話しながら帳簿を作れる新機能　「Dots」にも対応",
-   "link": "https://japan.cnet.com/article/35256605/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-18T18:13:00+09:00",
-   "summary": "freeeは12月18日、「ChatGPT」と会話しながら「freee会計」で帳簿を作成・確認できる機能の提供を順次始めたと発表した。2026年分の確定申告に向けた機能で、領収書の写真を送って経費を登録できる。申告書の作成機能は2027年1月中旬以降に公開する予定だ。"
-  },
-  {
-   "title": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ",
-   "link": "https://japan.zdnet.com/article/35256617/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T17:59:00+09:00",
-   "summary": "矢野経済研究所が発表した国内生成AI／AIエージェント市場に関する調査によれば、2027年の市場規模が2414億円に達すると予測されている。"
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T17:00:00+09:00",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend…"
-  },
-  {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI News",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T17:00:00+09:00",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real…"
-  },
-  {
-   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T16:33:20+09:00",
-   "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
-  },
-  {
-   "title": "Netskope、端末上でローカルに動作するAIエージェントを制御する機能を発表",
-   "link": "https://japan.zdnet.com/article/35256609/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T16:30:00+09:00",
-   "summary": "Netskopeは「Skylight Agent Action Control」の機能拡張を発表した。エンドポイント上で動作するAIエージェントを把握し、そのリスクを評価した上で、エージェントの操作を制御できるようになる。"
-  },
-  {
-   "title": "Noetra、1100億・2260億パラメーターの国産LLMを開発--フィジカルAI支える基盤モデル",
-   "link": "https://japan.zdnet.com/article/35256608/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T16:08:00+09:00",
-   "summary": "Noetraは、経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する「FRONTia（フロンティア）プロジェクト」において、1100億パラメーターと2260億パラメーターの大規模言語モデル（LLM）を開発したと発表した。"
-  },
-  {
-   "title": "KPMGコンサルティング、AI基点のエンタープライズアーキテクチャー再構築を支援",
-   "link": "https://japan.zdnet.com/article/35256604/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-18T15:45:00+09:00",
-   "summary": "KPMGコンサルティングは、AI活用を基点とした企業のビジネス・IT構造（EA）の再構築に向けて、成熟度診断から構想策定、ガバナンス構築・運用まで、EA変革を一貫して支援するサービスの提供を開始した。"
-  },
-  {
-   "title": "ノエトラ、フィジカルAI見据えた国産LLM　日本語や安全性に強み",
-   "link": "https://www.watch.impress.co.jp/docs/news/2166060.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T15:09:51+09:00",
-   "summary": "Noetra(ノエトラ)は18日、経済産業省とNEDO(新エネルギー・産業技術総合開発機構)が推進する「FRONTiaプロジェクト」で、初の開発成果となる大規模言語モデル「Noetra-110B」「Noetra-226B-A20B」を発表した。AIロボットやフィジカルAIの社会実…"
-  },
-  {
-   "title": "MetaのAI「Muse」、日本でも音声で会話可能に　話しながら作業を依頼",
-   "link": "https://japan.cnet.com/article/35256598/",
-   "source": "CNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T14:41:00+09:00",
-   "summary": "米Metaは12月18日、AIエージェント「Muse」と音声で会話できる「ボイスモード」の提供を日本で始めたと発表した。会話を続けながら、Museに別の作業を進めてもらうこともできる。"
-  },
-  {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "source": "Hugging Face Blog",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T14:00:13+09:00",
-   "summary": ""
-  },
-  {
-   "title": "ドコモとインターステラ、「衛星ダイレクト通信」の事業化を検討",
-   "link": "https://japan.cnet.com/article/35256593/",
-   "source": "CNET Japan",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-18T13:55:00+09:00",
-   "summary": "インターステラテクノロジズは12月17日、スマートフォンと人工衛星を直接つなぐ「衛星ダイレクト通信」の事業化をNTTドコモと共同で検討すると発表した。両社は16日に基本合意書を交わし、宇宙での実証に向けて試験方法や検証項目を協議する。"
-  },
-  {
-   "title": "Meta、会話中に作業を並行処理する音声モデル「Muse Realtime Voice」",
-   "link": "https://www.watch.impress.co.jp/docs/news/2165994.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-18T13:14:45+09:00",
-   "summary": "Metaは17日(米国時間)、リアルタイムの音声対話モデル「Muse Realtime Voice」を発表した。AIエージェントとの自然な音声会話を実現するモデルで、パーソナルAIエージェント「Muse」に搭載したほか、Meta Model APIを通じて開発者向けにも提供開始し…"
-  },
-  {
-   "title": "Meta、10代のSNS利用を1日2時間に制限　深夜はアクセス禁止　米国で",
-   "link": "https://www.watch.impress.co.jp/docs/news/2165969.html",
-   "source": "Impress Watch",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-18T12:50:06+09:00",
-   "summary": "Metaは16日、米国でInstagramとFacebookの10代向け保護機能を強化すると発表した。15分ごとに休憩を促す機能や、おすすめ投稿を制限する機能を提供開始する。2027年2月には、両サービスの利用時間を合計で1日2時間に制限するほか、深夜のアクセス制限や学校登校中の…"
-  },
-  {
-   "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T12:45:00+09:00",
-   "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。"
-  },
-  {
-   "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T12:32:46+09:00",
-   "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。"
-  },
-  {
-   "title": "IBMとAWS、AIエージェントの全社展開を共同支援--基幹システム刷新からPQC対応まで",
-   "link": "https://japan.zdnet.com/article/35256590/",
-   "source": "ZDNET Japan",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T12:32:00+09:00",
-   "summary": "IBMとAmazon Web Services（AWS）は、企業のAIエージェント活用と基幹システムのモダナイゼーション、耐量子計算機暗号（PQC）への移行を支援する新たな協業体制「IBM AWS Transformation Group（IATG）」を発表した。"
-  },
-  {
-   "title": "ギバースが “スマホを使っているだけで毎月ゼロ円で寄付できる”体験をQTモバイルで提供開始。キューデングループのQTnetとの取組みにより実現",
-   "link": "https://prtimes.jp/main/html/rd/p/000000019.000157457.html",
-   "source": "PR TIMES",
-   "genres": [
-    "biz"
-   ],
-   "published": "2026-12-18T12:15:21+09:00",
-   "summary": "[株式会社ギバース] [画像1: https://prcdn.freetls.fastly.net/release_image/157457/19/157457-19-f60263f3643e3211332709f171ae726e-2400x1260.png?width=536…"
-  },
-  {
-   "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
-   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
-   "source": "ITmedia AI+",
-   "genres": [
-    "ai"
-   ],
-   "published": "2026-12-18T12:00:00+09:00",
-   "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。"
-  },
-  {
-   "title": "Claude、「ライブ翻訳」に対応　PCも話すだけで入力",
-   "link": "https://www.watch.impress.co.jp/docs/news/2165910.html",
-   "source": "Impress Watch",
-   "genres": [
-    "ai",
-    "biz"
-   ],
-   "published": "2026-12-18T11:52:37+09:00",
-   "summary": "Anthropicは17日(米国時間)、Claudeの新機能として、音声入力と音声会話の機能を拡充し、リアルタイムで音声翻訳する「ライブ翻訳(live translation)」ベータ版を提供開始した。"
   }
  ]
 }
